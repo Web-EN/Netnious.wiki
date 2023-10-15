@@ -1,0 +1,8 @@
+# Hola
+
+Aquí iré agregando tutoriales para la instalación de las herramientas a usar y las metodologías de desarrollo que usaremos, de esta manera todos trabajamos a la par :)
+
+- Mira sobre la [estrategia de trabajo]() y como llegamos a esta.
+- Arregla el [set up]() y aprende sobre ellos.
+
+Si encuentran algún error ortográfico o sintáctico no duden en cambiarlo o incluso mejorarlo.
