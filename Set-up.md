@@ -5,5 +5,9 @@ Herramientas a usar durante el desarrollo (Puede que incluyamos más)
 - [scrcpy](https://www.youtube.com/watch?v=A9aNvDYKZP0)
 - [Node.js](https://www.youtube.com/watch?v=czFj5zoI5uc)
 - Extensión de Flutter en vscode
+- Instalar lo siguiente mediante consola
+    - npm init (Prepara el set up para node)
+    - npm i dotenv (Enviroment variables, se usa para guardar información sensible, **NUNCA, PERO NUNCA, SUBIR AL REPOSITORIO**)
+    - npm install pg (Driver para postgreSQL)
 
 No se olviden de fijarse en la versión que están instalando para evitar problemas en el futuro.
