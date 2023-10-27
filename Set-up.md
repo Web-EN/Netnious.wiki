@@ -11,5 +11,6 @@ Herramientas a usar durante el desarrollo (Puede que incluyamos más)
     - npm i dotenv (Enviroment variables, se usa para guardar información sensible, **NUNCA, PERO NUNCA, SUBIR AL REPOSITORIO**)
     - npm install pg (Driver para postgreSQL)
     - npm i bcryptjs (Paquete para la encriptación)
+    - npm install express-session (Paquete para mantener la sesión)
 
 No se olviden de fijarse en la versión que están instalando para evitar problemas en el futuro.
