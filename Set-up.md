@@ -13,5 +13,6 @@ Herramientas a usar durante el desarrollo (Puede que incluyamos más)
     - npm i bcryptjs (Paquete para la encriptación)
     - npm install express-session (Paquete para mantener la sesión)
     - npm i multer (Para el manejo de archivos, pdf, docx, jpg, etc, subidos)
+    - npm i connect-pg-simple
 
 No se olviden de fijarse en la versión que están instalando para evitar problemas en el futuro.
